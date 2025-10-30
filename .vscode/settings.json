@@ -1,0 +1,8 @@
+{
+    "slidev.include": [
+        "*.md"
+    ],
+    "[markdown]": {
+        "editor.defaultFormatter": "antfu.slidev",
+    },
+}

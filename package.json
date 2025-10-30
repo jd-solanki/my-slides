@@ -1,0 +1,37 @@
+{
+  "name": "jd-solanki-slides",
+  "version": "0.0.0",
+  "type": "module",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "slidev build dev.md",
+    "dev": "slidev dev.md --open",
+    "export": "slidev export dev.md",
+    "screenshot": "slidev export dev.md --format png"
+  },
+  "dependencies": {
+    "@iconify-json/lucide": "^1.2.71",
+    "@iconify-json/simple-icons": "^1.2.56",
+    "@slidev/types": "^52.6.0",
+    "slidev-addon-tldraw": "^0.4.2"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^52.6.0"
+  },
+  "//": "Learn more: https://sli.dev/guide/write-theme.html",
+  "slidev": {
+    "colorSchema": "both",
+    "defaults": {
+      "fonts": {
+        "sans": "Nunito Sans",
+        "mono": "Fira Code"
+      }
+    }
+  }
+}

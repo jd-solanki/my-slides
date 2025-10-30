@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "antfu.slidev",
+    "matijao.vue-nuxt-snippets",
+    "vue.volar",
+    "bradlc.vscode-tailwindcss",
+    "antfu.smart-clicks",
+    "xabikos.javascriptsnippets",
+    "antfu.iconify",
+    "dbaeumer.vscode-eslint",
+    "antfu.browse-lite"
+  ]
+}
